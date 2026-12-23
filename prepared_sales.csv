@@ -1,0 +1,5 @@
+region,product,amount,high_value
+North,Book,120.0,True
+North,Pen,40.0,False
+South,Book,90.0,False
+South,Pen,90.0,False
